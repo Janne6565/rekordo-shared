@@ -22,11 +22,15 @@ import type { LegalDocument } from "./types.js";
  * fetches covers straight from mzstatic.com. Apple does not participate in the EU-US Data
  * Privacy Framework, relying on the Global CBPR and PRP systems instead, so the transfer
  * stays on Art. 49 (1) (b) rather than moving to an adequacy decision.
+ *
+ * 1.3 (2026-12-29) adds how and on what an account was made, which the server now keeps with
+ * the account. It rests on Art. 6 (1) (f) rather than on the contract: the app works without
+ * it, and it is there to see where sign-ups come from and to notice fake ones.
  */
 export const PRIVACY_POLICY: LegalDocument = {
   id: "privacy",
-  version: "1.2",
-  effective: "2026-09-21",
+  version: "1.3",
+  effective: "2026-12-29",
   title: { de: "Datenschutzerklärung", en: "Privacy policy" },
   lede: {
     de: "Informationen nach Art. 13 und 14 DSGVO",
@@ -53,8 +57,8 @@ export const PRIVACY_POLICY: LegalDocument = {
       heading: { de: "Welche Daten wir verarbeiten", en: "What data we process" },
       paragraphs: [
         {
-          de: "Kontodaten: E-Mail-Adresse, Passwort-Hash, Anzeigename, optional ein Handle und ein Profilbild. Bei Anmeldung über Google oder Apple zusätzlich die von dort übermittelte Kennung und E-Mail-Adresse.",
-          en: "Account data: e-mail address, password hash, display name, optionally a handle and a profile picture. If you sign in with Google or Apple, additionally the identifier and e-mail address those services pass on.",
+          de: "Kontodaten: E-Mail-Adresse, Passwort-Hash, Anzeigename, optional ein Handle und ein Profilbild. Bei Anmeldung über Google oder Apple zusätzlich die von dort übermittelte Kennung und E-Mail-Adresse. Außerdem, wie du dich registriert hast (E-Mail, Google oder Apple) und auf welcher Plattform (iPhone, Android oder Web).",
+          en: "Account data: e-mail address, password hash, display name, optionally a handle and a profile picture. If you sign in with Google or Apple, additionally the identifier and e-mail address those services pass on. Also how you signed up (e-mail, Google or Apple) and on which platform (iPhone, Android or web).",
         },
         {
           de: "Sammlungsdaten: deine Exemplare mit Format, Zustand, Kaufpreis, Fundort, Notizen, Bewertungen und selbst hochgeladenen Fotos, deine Wunschliste sowie Freundschaften und Freigabe-Einstellungen.",
@@ -83,8 +87,8 @@ export const PRIVACY_POLICY: LegalDocument = {
       heading: { de: "Rechtsgrundlagen", en: "Legal bases" },
       paragraphs: [
         {
-          de: "Konto, Synchronisierung und Benachrichtigungen: Art. 6 Abs. 1 lit. b DSGVO (Vertrag). Freundesliste, Handle-Suche und öffentliche Profile: Art. 6 Abs. 1 lit. a DSGVO (Einwilligung, jederzeit in den Freigabe-Einstellungen widerrufbar). Server-Logs, Server-Messwerte, Traces, Bot-Schutz und Missbrauchsabwehr: Art. 6 Abs. 1 lit. f DSGVO; unser berechtigtes Interesse ist ein sicherer und funktionierender Dienst. Einwilligungsnachweise: Art. 6 Abs. 1 lit. c DSGVO in Verbindung mit Art. 7 Abs. 1 DSGVO.",
-          en: "Account, synchronisation and notifications: Art. 6 (1) (b) GDPR (contract). Friends list, handle search and public profiles: Art. 6 (1) (a) GDPR (consent, withdrawable at any time in the sharing settings). Server logs, server metrics, traces, bot protection and abuse prevention: Art. 6 (1) (f) GDPR; our legitimate interest is a secure service that works. Consent records: Art. 6 (1) (c) in conjunction with Art. 7 (1) GDPR.",
+          de: "Konto, Synchronisierung und Benachrichtigungen: Art. 6 Abs. 1 lit. b DSGVO (Vertrag). Freundesliste, Handle-Suche und öffentliche Profile: Art. 6 Abs. 1 lit. a DSGVO (Einwilligung, jederzeit in den Freigabe-Einstellungen widerrufbar). Server-Logs, Server-Messwerte, Traces, Bot-Schutz und Missbrauchsabwehr: Art. 6 Abs. 1 lit. f DSGVO; unser berechtigtes Interesse ist ein sicherer und funktionierender Dienst. Art und Plattform der Registrierung: ebenfalls Art. 6 Abs. 1 lit. f DSGVO; unser berechtigtes Interesse ist, zu verstehen, worüber neue Konten entstehen, und missbräuchliche Registrierungen zu erkennen. Einwilligungsnachweise: Art. 6 Abs. 1 lit. c DSGVO in Verbindung mit Art. 7 Abs. 1 DSGVO.",
+          en: "Account, synchronisation and notifications: Art. 6 (1) (b) GDPR (contract). Friends list, handle search and public profiles: Art. 6 (1) (a) GDPR (consent, withdrawable at any time in the sharing settings). Server logs, server metrics, traces, bot protection and abuse prevention: Art. 6 (1) (f) GDPR; our legitimate interest is a secure service that works. How and on which platform you signed up: likewise Art. 6 (1) (f) GDPR; our legitimate interest is understanding where new accounts come from and recognising abusive sign-ups. Consent records: Art. 6 (1) (c) in conjunction with Art. 7 (1) GDPR.",
         },
         {
           de: "Diagnosedaten der Website: Art. 6 Abs. 1 lit. a DSGVO und § 25 Abs. 1 TDDDG (Einwilligung). Die Website fragt beim ersten Besuch, nichts ist vorausgewählt, und ohne Antwort wird nichts gesendet. Du kannst die Stufe jederzeit mit Wirkung für die Zukunft in den Einstellungen unter Datenschutz ändern oder auf „Nichts“ stellen.",
